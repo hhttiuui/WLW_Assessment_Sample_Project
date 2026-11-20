@@ -1,0 +1,26 @@
+# Keil MDK 编译产物
+MDK-ARM/WLW/
+MDK-ARM/RTE/
+MDK-ARM/*.uvguix.*
+MDK-ARM/DebugConfig/
+*.o
+*.d
+*.crf
+*.lst
+*.htm
+*.map
+*.axf
+*.hex
+*.bin
+*.elf
+*.lnp
+*.iex
+*.sct
+
+# CubeMX 备份
+*.bak
+*.mxproject
+
+# IDE 杂项
+JLinkLog.txt
+EventRecorderStub.scvd
